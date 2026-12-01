@@ -1,0 +1,11 @@
+{
+  "profile": "https://stem.elearning.unipd.it/blocks/course_managers/manager.php?b=175&id=13355",
+  "academicYearStartsMonth": 9,
+  "keepAcademicYears": 2,
+  "catalogues": {
+    "statistics": "https://stem.elearning.unipd.it/course/search.php?search=INP9087105&perpage=all",
+    "signals": "https://stem.elearning.unipd.it/course/search.php?search=INL1001851&perpage=all",
+    "medical": "https://stem.elearning.unipd.it/course/search.php?search=INQ0092101&perpage=all",
+    "healthcare": "https://stem.elearning.unipd.it/course/search.php?search=Healthcare%20data%20management%20and%20analytics&perpage=all"
+  }
+}

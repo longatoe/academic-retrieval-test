@@ -1,0 +1,54 @@
+{
+  "checked": "2026-12-01",
+  "courses": [
+    {
+      "id": "17222",
+      "year": 2026,
+      "family": "statistics",
+      "title": "Metodi statistici per la bioingegneria (B)",
+      "subtitle": "Master’s degree in Bioengineering"
+    },
+    {
+      "id": "17058",
+      "year": 2026,
+      "family": "signals",
+      "title": "Elaborazione di segnali biologici",
+      "subtitle": "Master’s degree in Bioengineering"
+    },
+    {
+      "id": "17814",
+      "year": 2026,
+      "family": "healthcare",
+      "title": "Healthcare data management and analytics",
+      "subtitle": "PhD in Information Engineering"
+    },
+    {
+      "id": "13945",
+      "year": 2025,
+      "family": "statistics",
+      "title": "Metodi statistici per la bioingegneria (B)",
+      "subtitle": "Master’s degree in Bioengineering"
+    },
+    {
+      "id": "13306",
+      "year": 2025,
+      "family": "signals",
+      "title": "Elaborazione di segnali biologici",
+      "subtitle": "Master’s degree in Bioengineering"
+    },
+    {
+      "id": "14966",
+      "year": 2025,
+      "family": "medical",
+      "title": "Medical big data sources and clinical decision support systems",
+      "subtitle": "Master’s degree in Bioengineering"
+    },
+    {
+      "id": "14685",
+      "year": 2025,
+      "family": "healthcare",
+      "title": "Healthcare data management and analytics",
+      "subtitle": "PhD in Information Engineering"
+    }
+  ]
+}
