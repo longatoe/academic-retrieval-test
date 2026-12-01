@@ -57,6 +57,14 @@ Only report files and diagnostic screenshots are uploaded, retained for 7 days.
 - Scopus Search API without a key: HTTP 401.
 - SCImago HTTP and Chromium: HTTP 403 access challenges.
 
-These are local observations, not GitHub runner results. GitHub testing is pending
-authenticated repository creation. The SCImago parser is tested against synthetic
-fixtures; its compatibility with live historical tables remains unverified.
+These are local observations, not GitHub runner results. The SCImago parser is
+tested against synthetic fixtures; its compatibility with live historical
+tables remains unverified.
+
+## GitHub test completed
+
+The [first GitHub run](https://github.com/longatoe/academic-retrieval-test/actions/runs/46690659228)
+completed in 1 minute 11 seconds; all 18 offline tests passed. Teaching succeeded,
+but Scholar, Scopus and SCImago did not yield usable bibliometric data from
+GitHub's runner. See [the recorded results](GITHUB-RESULTS.md) for individual
+HTTP/browser outcomes and next steps. No website was deployed.
