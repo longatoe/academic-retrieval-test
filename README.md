@@ -4,6 +4,14 @@ Tests what Enrico Longato's academic website can retrieve using free,
 unattended GitHub Actions. This repository contains no website and no Pages
 deployment. There are no scheduled runs: it runs on a push or a manual request.
 
+## Instructions for a future website maintainer
+
+Read [AGENTS.md](AGENTS.md) and [UPDATE_GUIDE.md](UPDATE_GUIDE.md) for the owner's
+manual-update procedure. This repository holds an interim copy of those
+instructions; it is still the retrieval experiment, not the website. The guide
+identifies the current local website package. Keep the two files at the root of
+the final website repository when that repository is established.
+
 Sources tested:
 
 - Google Scholar: complete publication list, per-paper citations, total
